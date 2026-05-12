@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management System | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+  <header class="topbar">
+    <div class="brand compact">
+      <div class="brand-mark">EM</div>
+      <div>
+        <p class="eyebrow">Employee Management</p>
+        <h1>Dashboard</h1>
+      </div>
+    </div>
+    <button id="logoutBtn" class="ghost-btn">Logout</button>
+  </header>
+
+  <main class="dashboard-shell">
+    <section class="stats-grid">
+      <article class="stat-card">
+        <span>Total Employees</span>
+        <strong id="totalEmployees">0</strong>
+      </article>
+      <article class="stat-card accent">
+        <span>Departments</span>
+        <strong id="totalDepartments">0</strong>
+      </article>
+      <article class="stat-card success">
+        <span>Average Salary</span>
+        <strong id="averageSalary">$0</strong>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="card form-card">
+        <div class="section-heading">
+          <p class="eyebrow">New Record</p>
+          <h2>Add Employee</h2>
+        </div>
+
+        <form id="employeeForm" class="form-grid" novalidate>
+          <div class="field">
+            <label for="employeeName">Full Name</label>
+            <input type="text" id="employeeName" name="employeeName" placeholder="Aisha Rao">
+            <small class="error-message" id="employeeNameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="employeeEmail">Email</label>
+            <input type="email" id="employeeEmail" name="employeeEmail" placeholder="aisha@company.com">
+            <small class="error-message" id="employeeEmailError"></small>
+          </div>
+
+          <div class="field two-column">
+            <label for="employeeDepartment">Department</label>
+            <select id="employeeDepartment" name="employeeDepartment">
+              <option value="">Select department</option>
+              <option value="Engineering">Engineering</option>
+              <option value="Human Resources">Human Resources</option>
+              <option value="Finance">Finance</option>
+              <option value="Marketing">Marketing</option>
+              <option value="Operations">Operations</option>
+              <option value="Sales">Sales</option>
+            </select>
+            <small class="error-message" id="employeeDepartmentError"></small>
+          </div>
+
+          <div class="field two-column">
+            <label for="employeeRole">Role</label>
+            <input type="text" id="employeeRole" name="employeeRole" placeholder="Frontend Developer">
+            <small class="error-message" id="employeeRoleError"></small>
+          </div>
+
+          <div class="field two-column">
+            <label for="employeeSalary">Salary</label>
+            <input type="number" id="employeeSalary" name="employeeSalary" placeholder="55000" min="1">
+            <small class="error-message" id="employeeSalaryError"></small>
+          </div>
+
+          <div class="field two-column">
+            <label for="employeeJoinDate">Joining Date</label>
+            <input type="date" id="employeeJoinDate" name="employeeJoinDate">
+            <small class="error-message" id="employeeJoinDateError"></small>
+          </div>
+
+          <button type="submit" class="primary-btn">Add Employee</button>
+        </form>
+      </article>
+
+      <article class="card table-card">
+        <div class="table-toolbar">
+          <div class="section-heading">
+            <p class="eyebrow">Directory</p>
+            <h2>Employee Table</h2>
+          </div>
+          <div class="search-box">
+            <label for="searchEmployee" class="sr-only">Search employee</label>
+            <input type="search" id="searchEmployee" placeholder="Search by name, email, role...">
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>Role</th>
+                <th>Salary</th>
+                <th>Joined</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="employeeTableBody"></tbody>
+          </table>
+        </div>
+
+        <div id="emptyState" class="empty-state">
+          <h3>No employees found</h3>
+          <p>Add an employee or adjust your search keyword.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

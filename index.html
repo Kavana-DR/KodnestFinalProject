@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management System | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <main class="auth-shell">
+    <section class="auth-panel">
+      <div class="brand">
+        <div class="brand-mark">EM</div>
+        <div>
+          <p class="eyebrow">Employee Management</p>
+          <h1>Welcome Back</h1>
+        </div>
+      </div>
+
+      <p class="auth-copy">
+        Sign in to manage employee records, search teams, and keep staff details organized.
+      </p>
+
+      <form id="loginForm" class="form-grid" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="admin" autocomplete="username">
+          <small class="error-message" id="usernameError"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="admin123" autocomplete="current-password">
+          <small class="error-message" id="passwordError"></small>
+        </div>
+
+        <button type="submit" class="primary-btn">Login</button>
+      </form>
+
+      <p class="hint">Demo credentials: <strong>admin</strong> / <strong>admin123</strong></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
