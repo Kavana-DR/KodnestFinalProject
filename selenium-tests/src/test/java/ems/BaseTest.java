@@ -40,7 +40,7 @@ public class BaseTest {
     }
 
     protected void openLoginPage() {
-        driver.get(resolveAppFile("index.html"));
+        driver.get("https://kodnest-final-project.vercel.app/");
     }
 
     protected void loginAsAdmin() {
