@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Employee Management System Selenium Suite" parallel="false">
+  <test name="Employee Management UI Tests">
+    <classes>
+      <class name="ems.LoginTest"/>
+      <class name="ems.AddEmployeeTest"/>
+      <class name="ems.SearchEmployeeTest"/>
+      <class name="ems.DeleteEmployeeTest"/>
+    </classes>
+  </test>
+</suite>
